@@ -1,0 +1,36 @@
+.div {
+  width: 300px;
+  margin: 0 auto;
+}
+
+.title {
+  display: flex;
+
+  justify-content: center;
+}
+
+.product-photo {
+  width: 250px;
+  height: 250px;
+}
+
+.info {
+  color: rgb(128, 128, 128);
+  margin: 5px 0;
+  transition: color 0.2s ease;
+}
+
+.info:hover {
+  color: rgb(77, 61, 61);
+}
+
+.product-item {
+  border-radius: 10px;
+  border: 2px solid transparent;
+  transition: border-color 0.2s ease;
+  padding: 5px;
+}
+
+.product-item:hover {
+  border-color: rgb(77, 61, 61);
+}

@@ -1,0 +1,28 @@
+{
+  "name": "home-work---7",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start": "parcel src/index.html",
+    "build": "parcel build src/index.html --dist-dir docs --public-url ./"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sofiamat/home-work---7.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/sofiamat/home-work---7/issues"
+  },
+  "homepage": "https://github.com/sofiamat/home-work---7#readme",
+  "devDependencies": {
+    "@parcel/transformer-inline-string": "^2.16.4",
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "handlebars": "^4.7.9"
+  }
+}
